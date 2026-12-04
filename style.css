@@ -195,3 +195,44 @@ body {
     max-width: 1080px;
     margin: auto;
 }
+.boletin {
+    background-color: #24282b;
+    color: #ffffff;
+    padding: 25px 0;
+}
+
+.suscripcion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.boletin h2 {
+    font-size: 22px;
+    margin: 0;
+}
+
+.boletin form {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0;
+}
+
+.boletin input {
+    width: 260px;
+    height: 38px;
+    padding: 0 10px;
+    border: 1px solid #cccccc;
+    font-size: 14px;
+}
+
+.boletin button {
+    height: 38px;
+    padding: 0 20px;
+    background-color: #e8491d;
+    color: #ffffff;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+}
