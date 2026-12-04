@@ -176,44 +176,22 @@ nav a.activo {
 nav a:hover {
     color: #1293d4;
 }
-header {
-    background-color: #24282b;
-    color: #ffffff;
-    border-bottom: 5px solid #1293d4;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.encabezado {
-    height: 100px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-header h1 {
-    font-size: 32px;
-}
-
-header h1 span {
-    color: #1293d4;
-}
-
-nav ul {
-    list-style: none;
-    display: flex;
-    gap: 40px;
-}
-
-nav a {
-    color: #ffffff;
-    text-decoration: none;
+body {
+    font-family: Arial, Helvetica, sans-serif;
     font-size: 16px;
+    line-height: 1.4;
+    background-color: #f4f4f4;
+    color: #24282b;
 }
 
-nav a.activo {
-    color: #1293d4;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #1293d4;
+.contenedor {
+    width: 90%;
+    max-width: 1080px;
+    margin: auto;
 }
