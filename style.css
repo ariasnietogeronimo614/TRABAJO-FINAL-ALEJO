@@ -338,3 +338,10 @@ body {
         width: 100%;
     }
 }
+footer {
+    background-color: #1293d4;
+    color: #ffffff;
+    text-align: center;
+    padding: 32px 0;
+    font-size: 15px;
+}
