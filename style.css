@@ -551,3 +551,75 @@ footer {
         flex-direction: column;
     }
 }
+.contenido-interno {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+    padding: 20px 0 30px;
+}
+.contenido-nosotros {
+    flex: 1;
+    min-width: 0;
+}
+
+.contenido-nosotros h2 {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+.descripcion-nosotros {
+    font-size: 16px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+.parrafo-oscuro {
+    background-color: #35424a;
+    color: white;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+.parrafo-oscuro p {
+    font-size: 16px;
+    line-height: 1.4;
+}
+.imagen-nosotros {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.barra-lateral {
+    width: 320px;
+    flex-shrink: 0;
+}
+.que-hacemos {
+    background-color: #35424a;
+    color: white;
+    padding: 30px 15px;
+}
+
+.que-hacemos h3 {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.que-hacemos p {
+    font-size: 16px;
+    line-height: 1.4;
+}
+@media (max-width: 768px) {
+
+    .contenido-interno {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .contenido-nosotros {
+        width: 100%;
+    }
+
+    .barra-lateral {
+        width: 100%;
+    }
+
+}
